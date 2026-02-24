@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+header{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #1A0066;
+    /* border: 2px solid blue; */
+}
+header .container{
+    width: 450px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 3px solid rgb(39, 119, 183);
+}
+header .container .d{
+    width: 445px;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid rgb(40, 190, 163);
+}
+header .container .d img{
+    width: 40px;
+    height: 40px;
+    margin-left: 20px;
+}
+header .container .d p{
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+header .container .g h1{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;    
+    margin-top: 10px;
+    text-align: center;
+}
+header .container .pi{
+    width: 450px;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 283px;
+    /* border: 3px solid red; */
+}
+header .container .pi img{
+    width: 30px;
+    height: 30px;
+}
+header .container li a p:hover{
+    color: pink;
+    transition-delay: 00.1s;
+}
+header .container .g{
+    width: 250px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20%;
+    /* border: 2px solid yellow; */
+}
+header .container .g img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+header .container .lp{
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* border: 2px solid red; */
+}
+header .container .lp h1{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;    
+    margin-top: 10px;
+    text-align: center;
+}
+header .container .lp li a{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;    
+    margin-top: 10px;
+    text-align: center;
+}
+header .container .lp img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+header .container .lp li a:hover{
+    color: pink;
+    transition-delay: 00.1s;
+}
+header .container .bit li a:hover{
+    color: pink;
+    transition-delay: 00.1s;
+}
+header .container .bit li a{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;    
+    margin-top: 10px;
+    text-align: center;
+}
+header .container .bit{
+    width: 400px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* border: 2px solid red; */
+}
+header .container .bit img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; 
+}
